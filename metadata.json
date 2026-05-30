@@ -1,0 +1,6 @@
+{
+  "name": "Tanks 2.5D Core Builder",
+  "description": "Senior Unity DevHub for multiplatform project 'Tanks 2.5D: Proryv'. Includes an interactive 2.5D gameplay simulator, parameterized C# script generator, and scene setup guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
